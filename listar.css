@@ -1,17 +1,54 @@
-h1{
-    text-align: left;
+@import url('https://fonts.googleapis.com/css2?family=Bungee&family=Geo:ital@0;1&display=swap');
+
+body {
+  background-color: #336dcb;
+  font-family: "Geo", sans-serif;
+  font-weight: bold;
+  margin: 0;
+  padding: 0;
+  text-align: center;
 }
 
-body{
-background-image: url(images.png);
-} 
+h1 {
+  font-family: "Bungee", sans-serif;
+  margin: 20px 0;
+  color: #1a3a6d;
+  font-size: 26px;
+}
+
 table {
-    background-color: white;
-    opacity: 1;
-    border-collapse: collapse;
-    width: 100%;
-  }
-  th, td {
-    border: 1px solid black;
-    padding: 8px;
-  }
+  margin: 20px auto;
+  border-collapse: collapse;
+  width: 70%;
+  background-color: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+th {
+  font-family: "Bungee", sans-serif;
+  background-color: #1a3a6d;
+  color: white;
+  padding: 12px;
+  font-size: 14px;
+  text-align: left;
+
+}
+
+td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: left;
+  font-size: 18px;
+}
+
+/* zebra pog*/
+tr:nth-child(even) {
+  background-color: #f0f6ff; /* azul clarinho */
+}
+
+/* destaque quando passa o mouse */
+tr:hover {
+  background-color: #d9e9ff;
+}

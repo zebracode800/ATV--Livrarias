@@ -1,20 +1,73 @@
-h1{
-    text-align: left;
+@import url('https://fonts.googleapis.com/css2?family=Bungee&family=Geo:ital@0;1&display=swap');
+
+body {
+  background-color: #e57777; 
+  font-family: "Geo", sans-serif;
+  font-weight: bold;
+  margin: 0;
+  padding: 0;
+  text-align: center;
 }
 
-body{
-background-image: url(images.png);
-} 
-table {
-    background-color: white;
-    opacity: 1;
-    border-collapse: collapse;
-    width: 100%;
-  }
-  th, td {
-    border: 1px solid black;
-    padding: 8px;
-  }
- .excluir{
+h1 {
+  font-family: "Bungee", sans-serif;
+  margin: 30px 0;
+  color: #891a1a; 
+  font-size: 28px;
+}
 
-  }
+table {
+  margin: 20px auto;
+  border-collapse: separate; 
+  border-spacing: 0;
+  width: 80%;
+  max-width: 900px;
+  background-color: #ffe6e6;
+  border: 3px solid #631010;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+th, td {
+  padding: 14px 20px;
+  text-align: left;
+  font-size: 18px;
+}
+
+th {
+  background-color: #b22222;
+  color: white;
+  font-family: "Bungee", sans-serif;
+  font-size: 18px;
+}
+
+td {
+  background-color: #ffcaca;
+}
+
+td:nth-child(1) {
+  font-weight: bold; 
+}
+
+/* zebra :) */
+tr:nth-child(even) td {
+  background-color: #ffd6d6;
+}
+
+button.excluir {
+  margin: 10px 0;
+  padding: 10px 22px;
+  background-color: #d9534f;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-family: "Bungee", sans-serif;
+  font-size: 14px;
+  transition: background-color 0.3s;
+}
+
+button.excluir:hover {
+  background-color: #c9302c;
+}
